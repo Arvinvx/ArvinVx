@@ -1,6 +1,4 @@
-# hey, i'm arvin.
-
-Mostly researching LLMs, experimenting with deep learning, and building AI agents. Sometimes I get into reinforcement learning, robotics, and physical AI.
+Mostly researching/learning LLMs, experimenting with deep learning, and building AI agents. Sometimes I get into reinforcement learning, robotics, and physical AI.
 
 ### ~/currently
 
